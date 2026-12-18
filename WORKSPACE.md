@@ -388,3 +388,4 @@ Cross-fitted scored-row WP over all valid (each sequence scored by a model that 
 - **LB 2026-11-08: sweep13_ens.zip 0.66009 (44m17s)** = sweep11_mix -0.00012 (noise). sweep12_routed was submitted twice:
   0.66007 both times -> the LB is deterministic; the ~0.0001-0.0002 differences between our variants are differences in
   the test sample, not signal. Plateau: sweep11_mix.zip 0.66021 stays the final pick (rank 251 / 5760 on 2026-11-08).
+- Final result: private leaderboard 0.66940, rank 220 / 5842 (public rank 292).
